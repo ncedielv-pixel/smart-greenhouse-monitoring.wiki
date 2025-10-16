@@ -893,7 +893,7 @@ Interfaz web | Permite al usuario consultar el estado del   invernadero y escuch
 
 </html>
 
-Tecnologías Utilizadas | Technologies Used
+## Tecnologías Utilizadas | Technologies Used
 
 - Frontend: React.js / Vue.js
 
@@ -907,7 +907,7 @@ Tecnologías Utilizadas | Technologies Used
 
 - Infraestructura: Firebase / Google Cloud Platform
 
-Comunicación entre módulos | Module Communication
+## Comunicación entre módulos | Module Communication
 
 graph TD
     A[Sensor Simulator] --> B[Data Interpreter]
