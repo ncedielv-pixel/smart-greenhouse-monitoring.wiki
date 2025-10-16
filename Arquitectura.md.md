@@ -1,0 +1,1 @@
+La arquitectura del sistema está diseñada para ofrecer una solución escalable, accesible y multilingüe para el monitoreo inteligente de invernaderos de rosas de exportación. Se compone de varios módulos que interactúan entre sí para simular sensores, interpretar datos, generar reportes hablados y permitir acceso remoto.
