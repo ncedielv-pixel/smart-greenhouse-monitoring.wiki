@@ -1,11 +1,14 @@
-## Tecnologías: JavaScript / Python
+Este módulo genera datos ambientales simulados para representar condiciones reales del invernadero.
 
-• 	Sensores simulados
+## Sensores Simulados
+- Temperatura (°C)
+- Humedad (%)
+- pH del suelo (escala 0–14)
 
-• 	Temperatura
+# Características
 
-• 	Humedad
+- Frecuencia de actualización configurable
+- Generación aleatoria dentro de rangos definidos
+- Posibilidad de integrar sensores físicos en versiones futuras
 
-• 	pH del suelo
 
-• 	Frecuencia de actualización: configurable por el usuario
