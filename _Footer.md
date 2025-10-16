@@ -1,7 +1,7 @@
 ![Portada del proyecto](https://copilot.microsoft.com/th/id/BCO.3158540f-89dc-40dc-93ac-f62050ac4c5e.png)
 
-## nicolas cediel
-## felipe
+## Nicolas Ricardo cediel Villamizar
+## Felipe Armando Ruiz Fiquitiva 
 
 # Descripción General / Overview
 
