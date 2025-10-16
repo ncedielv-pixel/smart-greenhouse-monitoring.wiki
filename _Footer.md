@@ -1,20 +1,7 @@
 ![Portada del proyecto](https://copilot.microsoft.com/th/id/BCO.3158540f-89dc-40dc-93ac-f62050ac4c5e.png)
 
 
-
-## 📁 Navegación de la Wiki | Wiki Navigation
-
-- [Arquitectura del Sistema](Arquitectura.md)  
-- [Simulación de Sensores](SimulacionSensores.md)  
-- [Casos de Uso](CasosUso.md)  
-- [Roadmap del Proyecto](Roadmap.md)  
-- [Multilenguaje y TTS](Multilenguaje.md)
-
----
-
-
-
-Descripcion general / Overview
+# Descripcion general / Overview
 
 Este proyecto tiene como objetivo desarrollar una aplicación web que permita monitorear el estado de un invernadero de rosas de exportación mediante reportes hablados generados en lenguaje natural. Utiliza tecnologías de computación cognitiva, simulación de sensores y APIs de Text-to-Speech para ofrecer una experiencia accesible, multilingüe y automatizada.
 
