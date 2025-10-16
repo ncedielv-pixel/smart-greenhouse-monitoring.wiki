@@ -28,7 +28,7 @@ Objetivos del proyecto / project goals
 
 Stakeholders
 
-<img width="686" height="317" alt="Captura de pantalla 2025-10-15 193800" src="https://github.com/user-attachments/assets/6ccb79d7-fbf6-431c-9901-9723228e98e6" />
+<img width="496" height="137" alt="Captura de pantalla 2025-10-15 194907" src="https://github.com/user-attachments/assets/6caeb9f1-c56a-4207-8b9c-758ed0124f6b" />
 
 Componentes del Proyecto | Project Components
 
