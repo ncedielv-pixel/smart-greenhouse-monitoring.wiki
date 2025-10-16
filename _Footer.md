@@ -1,5 +1,8 @@
 ![Portada del proyecto](https://copilot.microsoft.com/th/id/BCO.3158540f-89dc-40dc-93ac-f62050ac4c5e.png)
 
+## nicolas cediel
+## felipe
+
 # Descripción General / Overview
 
 Este proyecto tiene como objetivo desarrollar una aplicación web inteligente para el monitoreo de un invernadero dedicado al cultivo de rosas de exportación. La solución genera reportes hablados en lenguaje natural, utilizando tecnologías de computación cognitiva, simulación de sensores y APIs de Text-to-Speech. El sistema está diseñado para ser accesible, multilingüe y automatizado, facilitando la supervisión remota y la toma de decisiones técnicas.
