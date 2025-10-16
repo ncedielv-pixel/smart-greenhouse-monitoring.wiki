@@ -1,0 +1,3 @@
+- Autenticación básica para usuarios autorizados
+- Acceso desde dispositivos móviles y escritorio
+- Diseño responsive y accesible
