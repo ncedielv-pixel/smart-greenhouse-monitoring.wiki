@@ -3,7 +3,7 @@ La arquitectura del sistema está diseñada para ofrecer una solución escalable
 [Simulador de Sensores] → [Motor Cognitivo] → [Generador de Reportes] → [API Text-to-Speech] → [Interfaz Web Multilingüe]
 
 Componentes Principales
-1. Frontend (Interfaz de Usuario)
+Frontend (Interfaz de Usuario)
 - Tecnologías: React.js / Vue.js
 - Funciones:
 - Selector de idioma (español/inglés)
