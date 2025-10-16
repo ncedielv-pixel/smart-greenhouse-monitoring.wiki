@@ -1,42 +1,6 @@
 ![Portada del proyecto](https://copilot.microsoft.com/th/id/BCO.3158540f-89dc-40dc-93ac-f62050ac4c5e.png)
 
-# 🌿 Aplicación Cognitiva para Monitoreo de Invernadero Inteligente  
-**Smart Greenhouse Monitoring with Cognitive Voice Reporting**
 
-![Portada del proyecto](https://copilot.microsoft.com/th/id/BCO.3158540f-89dc-40dc-93ac-f62050ac4c5e.png)
-
----
-
-## 📘 Descripción General | Overview
-
-Este proyecto tiene como objetivo desarrollar una aplicación web que permita monitorear el estado de un invernadero de rosas de exportación mediante reportes hablados generados en lenguaje natural. Utiliza tecnologías de computación cognitiva, simulación de sensores y APIs de Text-to-Speech para ofrecer una experiencia accesible, multilingüe y automatizada.
-
-> This project aims to develop a web-based application that monitors the status of a rose-export greenhouse through natural language voice reports. It leverages cognitive computing, sensor simulation, and Text-to-Speech APIs to deliver an accessible, multilingual, and automated experience.
-
----
-
-## 🎯 Objetivos del Proyecto | Project Goals
-
-- Simular la lectura de sensores (temperatura, humedad, pH).  
-- Interpretar los datos y generar reportes en lenguaje natural.  
-- Convertir los reportes en voz utilizando una API TTS.  
-- Ofrecer la aplicación en **español e inglés**.  
-- Permitir acceso remoto desde cualquier dispositivo.
-
----
-
-## 👥 Stakeholders
-
-| Stakeholder | Rol / Role | Interés / Interest |
-|-------------|------------|--------------------|
-| Gerente de Producción | Gestión del cultivo | Eficiencia y calidad |
-| Ingenieros de Campo | Supervisión técnica | Acceso rápido a reportes |
-| Equipo de TI | Desarrollo | Integración de APIs y sensores |
-| Directores de Exportación | Comercial | Trazabilidad y transparencia |
-| Clientes Internacionales | Usuario final | Información clara y multilingüe |
-| Inversionistas | Financiamiento | Viabilidad y escalabilidad |
-
----
 
 ## 📁 Navegación de la Wiki | Wiki Navigation
 
