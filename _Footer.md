@@ -1,54 +1,5 @@
 ![Portada del proyecto](https://copilot.microsoft.com/th/id/BCO.3158540f-89dc-40dc-93ac-f62050ac4c5e.png)
 
-var estado ="";
-var temperatura= Math.round(Math.random()*(40-15)+parseInt(15));
-var humedad=Math.round(Math.random()*(100-10)+parseInt(10));
-
-if (14<temperatura<=20){
-    t="Temperatura Baja";
-}
-if (20<temperatura<=35)
-{
-    t="Temperatura Normal";
-}
-if (temperatura>35)
-{
-    t="Temperatura Alta";
-}
-
-if (10<humedad<=40){
-    h="Humedad Baja";
-}
-if (40<humedad<=80)
-{
-    h="Humedad Normal";
-}
-if (humedad>80)
-{
-    h="Humedad Alta";
-}
-
-document.getElementById('hablar').addEventListener("click",()=>{
-    decir(document.getElementById("texto").value);
-});
-
-document.getElementById('datos').addEventListener("click",()=>{
-    leer_datos(temperatura,humedad);
-    
-});
-
-
-function decir(texto){
-    speechSynthesis.speak(new SpeechSynthesisUtterance(texto));
-}
-
-function leer_datos(temperatura, humedad){
-    document.getElementById('temp').value=temperatura;
-    document.getElementById('hume').value=humedad;
-    document.getElementById('texto').value="El invernadero tiene"+" "+t+" "+"y"+" "+h;
-}
-
-
 # Descripcion general / Overview
 
 Este proyecto tiene como objetivo desarrollar una aplicación web que permita monitorear el estado de un invernadero de rosas de exportación mediante reportes hablados generados en lenguaje natural. Utiliza tecnologías de computación cognitiva, simulación de sensores y APIs de Text-to-Speech para ofrecer una experiencia accesible, multilingüe y automatizada.
